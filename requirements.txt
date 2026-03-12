@@ -1,0 +1,13 @@
+# ─── Apache Airflow ───────────────────────────────────────────────────────────
+#apache-airflow
+
+# ─── MLflow ──────────────────────────────────────────────────────────────────
+mlflow
+
+# ─── ML / Data Science ───────────────────────────────────────────────────────
+scikit-learn
+pandas
+numpy
+
+# ─── Utilities (usually installed with Airflow, listed for clarity) ───────────
+python-dotenv
